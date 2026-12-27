@@ -1,0 +1,6 @@
+streamlit
+Pillow
+fpdf2
+weasyprint
+comtypes 
+docx2pdf
